@@ -84,7 +84,7 @@ The trained SVM model achieves an accuracy of approximately **69.25%** on the va
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git](https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git)
+    git clone [https://github.com/modiharsh23/PRODIGY-ML-TASK-3](https://github.com/modiharsh23/PRODIGY-ML-TASK-3)
     cd YOUR-REPOSITORY-NAME
     ```
 
